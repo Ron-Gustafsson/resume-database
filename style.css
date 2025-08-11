@@ -1,0 +1,189 @@
+/* =====================
+   YLEINEN ULKOASU
+   ===================== */
+body {
+    background-color: #e7edf4; /* Vaaleansininen tausta */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+}
+
+/* =====================
+   YHTEINEN CONTAINER
+   ===================== */
+.container {
+    max-width: 700px;
+    margin: 20px auto;            /* Keskitetty ja yläväli */
+    background-color: #F2F2F2;    /* Vaalea tausta */
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+/* =====================
+   YLEISET LOMAKEKENTÄT
+   ===================== */
+.form-control,
+textarea {
+    margin-bottom: 1rem;
+}
+
+/* =====================
+   LINKKIEN ULKOASU
+   ===================== */
+a {
+    color: #0000A0;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+/* =====================
+   TAULUKKOJEN ULKOASU
+   ===================== */
+table {
+    width: 100%;
+    margin-top: 1rem;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.75rem;
+    border: 1px solid #dee2e6;
+}
+
+/* =====================
+   PIENILLE NÄYTÖILLE
+   ===================== */
+@media (max-width: 576px) {
+    .container {
+        padding: 1rem;
+    }
+}
+
+/* =====================
+   LOGIN-SIVU: YLEINEN
+   ===================== */
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background-color: #F2F2F2;
+}
+
+.login-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* =====================
+   LOGIN-SIVU: KENTÄT
+   ===================== */
+.login-form .form-control {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* =====================
+   LOGIN-SIVU: NAPPI
+   ===================== */
+.login-button {
+    color: #FFFFFF;
+    background-color: #1589FF; /* Dodger Blue */
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 25px;
+}
+
+.login-button:hover {
+    background-color: rgb(18, 18, 200); /* tummempi */
+    cursor: pointer; /* näyttää käden ikonia hoverissa */
+}
+
+/* =====================
+   LOGIN-SIVU: LINKKI
+   ===================== */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* =========================
+   SALASANAKENTTÄ + NÄYTTÖNAPPI
+   ========================= */
+
+/* Poista oikea pyöristys inputilta */
+.input-group .form-control {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* Silmänappi samankokoiseksi ja yhtenäiseksi */
+.toggle-password-btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    padding: 0 12px;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+
+    /* Nämä tekevät napista saman korkuisen */
+    height: 46px;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover-väri */
+.toggle-password-btn:hover {
+    background-color: #e2e6ea;
+}
+
+/* Silmäikoni pienemmäksi ja ilman ylimääräistä reunaa */
+.toggle-password-btn i {
+    font-size: 1rem;
+    border: none;
+    padding: 0;
+}
+
+/* =====================
+   REGISTER SIVU: NAPPI
+   ===================== */
+.register-button {
+    color: #FFFFFF;
+    background-color: #00a606;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 25px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.register-button:hover {
+    background-color: #347235;
+}
+
+/* =====================
+   FLASH-VIESTIT (virheet yms.)
+   ===================== */
+.alert {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+}
